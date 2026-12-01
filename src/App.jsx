@@ -69,6 +69,7 @@ import CalendarDoor from './components/CalendarDoor'
 import SurpriseModal from './components/SurpriseModal'
 import { surprises } from './data/calendarData'
 import { settings } from './data/settings'
+import { cloudinaryImages } from '../src/data/cloudinaryImages'
 
 const STORAGE_KEY = 'little-christmas-calendar-opened'
 
@@ -215,7 +216,7 @@ export default function App() {
                                 aria-label="Open your Christmas advent calendar"
                             >
                                 <img
-                                    src="src\media\Tree.png"
+                                    src={cloudinaryImages.christmasTree}
                                     alt="A magical Christmas tree"
                                     className="welcome-tree-image"
                                 />

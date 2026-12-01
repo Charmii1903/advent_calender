@@ -25,6 +25,7 @@
 // }
 
 
+
 import { useEffect } from 'react'
 import { motion } from 'framer-motion'
 import { X, Heart } from 'lucide-react'
@@ -32,12 +33,10 @@ import SurpriseContent from './SurpriseContent'
 import { cloudinaryImages } from '../data/cloudinaryImages'
 
 const stickers = [
-  // { src: 'src/media/p1.png', className: 'sticker-holly' },
-  { src: 'src/media/p2.png', className: 'sticker-star' },
-  { src: 'src/media/p3.png', className: 'sticker-candy' },
-  { src: 'src/media/p4.png', className: 'sticker-snow' },
-  // { src: 'src/media/p5.png', className: 'sticker-gift' },
-  { src: 'src/media/p6.png', className: 'sticker-ornament' },
+  { className: 'sticker-star' },
+  { className: 'sticker-candy' },
+  { className: 'sticker-snow' },
+  { className: 'sticker-ornament' },
 ]
 
 export default function SurpriseModal({ item, onClose }) {
@@ -74,8 +73,8 @@ export default function SurpriseModal({ item, onClose }) {
         <div className="modal-stickers">
           {stickers.map((sticker, i) => (
             <motion.img
-              key={sticker.src}
-              src={sticker.src}
+              key={sticker.className}
+              src={cloudinaryImages.decorations[i]}
               alt=""
               aria-hidden="true"
               className={`modal-sticker ${sticker.className}`}
