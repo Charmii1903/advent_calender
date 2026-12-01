@@ -1,0 +1,28 @@
+const entries = [
+  ['A Letter From Me','A little letter, written just for you.','letter'],
+  ['Five Things I Love About You','Five little reminders of how wonderful you are.','five'],
+  ['My Favourite Memory of Us','A memory I wish I could relive with you.','memory'],
+  ['Things We Should Do Together','Our someday plans, waiting to happen.','someday'],
+  ['A Voice Note From Me','A little piece of me, whenever you need it.','voice'],
+  ['How Well Do You Know Us?','Let’s see how closely you’ve been paying attention.','quiz'],
+  ['An Appreciation Letter','A few things I never want you to forget.','appreciation'],
+  ['Guess the Memory','A tiny clue. Can you figure it out?','guess-memory'],
+  ['A customized playlist for us','A little music gallery.','song'],
+  ['Spin the Wheel','Let fate pick your little surprise.','wheel'],
+  ['Friendship Coupon Book','A few coupons you can redeem with me.','coupons'],
+  ['A Digital Certificate','An award for being wonderfully you.','certificate'],
+  ['Friendship Wrapped','Our year, in little moments and big laughs.','wrapped'],
+  ['Fake Award Ceremony','The very official awards you absolutely deserve.','awards'],
+  ['Read This When You Miss Me', 'For the days when the distance feels a little too big.', 'missMe'],
+  ['Fortune Cookie','A tiny fortune, made especially for you.','fortune'],
+  ['A Desktop Made for You','A little digital corner that belongs to you.','desktop'],
+  ['Friendship Bingo','How many of these sound suspiciously familiar?','bingo'],
+  ['Things I Never Say Enough','Little truths I should say more often.','unsaid'],
+  ['Our Story Map','Little places, little memories, one story.','map'],
+  ['Our Unfinished Bucket List','All the things we still have to do together.','bucket'],
+  ['Our Little Universe','Find little pieces of us among the stars.','universe'],
+  ['Friendship Vending Machine','Pick a mood. I have just the thing.','vending'],
+  ['Aquarium of Compliments','A tiny underwater world full of lovely things.','aquarium'],
+  ['Mini Friendship Escape Room','Three clues. One secret message. Can you unlock it?','escape']
+]
+export const surprises = entries.map(([title, subtitle, type], index) => ({ day:index+1, title, subtitle, type }))
