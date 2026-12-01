@@ -6,10 +6,10 @@ export const cloudinaryImages = {
 
   // SURPRISE MODAL - DECORATION STICKERS
   decorations: [
-    "https://res.cloudinary.com/djjrhbo0g/image/upload/v1796144091/ADVENT/p6_jts5g3.png",
-    "https://res.cloudinary.com/djjrhbo0g/image/upload/v1796144091/ADVENT/p4_zizaav.png",
-    "https://res.cloudinary.com/djjrhbo0g/image/upload/v1796144089/ADVENT/p3_yswxhf.png",
     "https://res.cloudinary.com/djjrhbo0g/image/upload/v1796144089/ADVENT/p2_s94jhx.png",
+    "https://res.cloudinary.com/djjrhbo0g/image/upload/v1796144089/ADVENT/p3_yswxhf.png",
+    "https://res.cloudinary.com/djjrhbo0g/image/upload/v1796144091/ADVENT/p4_zizaav.png",
+    "https://res.cloudinary.com/djjrhbo0g/image/upload/v1796144091/ADVENT/p6_jts5g3.png",
     "https://res.cloudinary.com/djjrhbo0g/image/upload/v1796144088/ADVENT/p1_uvc3ng.png",
   ],
   
